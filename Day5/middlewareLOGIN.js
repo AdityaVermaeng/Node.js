@@ -15,6 +15,6 @@ const checkLogIn=(req,res,next)=>{
 }
 app.use(checkLogIn);
 
-app.get('/',(req,res)=>{
+app.get('/home',(req,res)=>{
 	res.send("Welcome to Home Page");
 });
