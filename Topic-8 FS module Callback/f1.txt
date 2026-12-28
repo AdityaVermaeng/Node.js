@@ -1,0 +1,4 @@
+Hello World
+This is a demo text file created by fs.appendFile() method
+This is a demo text file created by fs.appendFile() method
+Hello guyzzz
